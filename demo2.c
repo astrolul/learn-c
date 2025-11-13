@@ -2,7 +2,7 @@
 
 int width; // Initalise width integer variable
 int length; // Initalise length integer variable
-int area; // Initalise area integer variable */
+int area; // Initalise area integer variable
 
 // Grab the object width from user input
 void getWidth() {
